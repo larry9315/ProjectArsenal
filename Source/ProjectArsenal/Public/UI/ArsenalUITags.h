@@ -1,0 +1,14 @@
+// Copyright Epic Games, Inc. All Rights Reserved.
+
+#pragma once
+
+#include "NativeGameplayTags.h"
+
+namespace ArsenalGameplayTags
+{
+	PROJECTARSENAL_API UE_DECLARE_GAMEPLAY_TAG_EXTERN(UI_Layer_Main);
+	PROJECTARSENAL_API UE_DECLARE_GAMEPLAY_TAG_EXTERN(UI_Layer_Modal);
+	PROJECTARSENAL_API UE_DECLARE_GAMEPLAY_TAG_EXTERN(UI_Layer_Notification);
+	PROJECTARSENAL_API UE_DECLARE_GAMEPLAY_TAG_EXTERN(UI_Layer_Loading);
+	PROJECTARSENAL_API UE_DECLARE_GAMEPLAY_TAG_EXTERN(UI_Layer_Debug);
+}
