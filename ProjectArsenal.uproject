@@ -23,7 +23,7 @@
 			"Enabled": true
 		},
 		{
-			"Name": "SlateModelViewViewModel",
+			"Name": "ModelViewViewModel",
 			"Enabled": true
 		}
 	]
